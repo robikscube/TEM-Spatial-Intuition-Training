@@ -10,6 +10,8 @@
 !scripts/multitopology_graphs.py
 !scripts/multitopology_retrain_graphs.py
 !scripts/train_multitopology_retrain.py
+!scripts/sensory_encoding_guardrails.py
+!scripts/anti_shortcut_controls.py
 !docker/
 !docker/pyproject.toml
 !docker/uv.lock
